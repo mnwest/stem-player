@@ -1,0 +1,12 @@
+.gradle/
+.gradle-user-home/
+.android-user-home/
+.kotlin/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+
+# Claude セッション
+.claude/

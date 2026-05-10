@@ -1,0 +1,13 @@
+{
+  "title": "Song A",
+  "artist": "Artist Name",
+  "album": "Album Name",
+  "durationMs": 210000,
+  "tracks": [
+    { "id": "vocal", "label": "Vocal", "file": "vocal.m4a" },
+    { "id": "drums", "label": "Drums", "file": "drums.m4a" },
+    { "id": "bass", "label": "Bass", "file": "bass.m4a" },
+    { "id": "other", "label": "Other", "file": "other.m4a" }
+  ],
+  "fullmix": "fullmix.m4a"
+}
